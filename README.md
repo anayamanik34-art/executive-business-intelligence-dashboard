@@ -26,20 +26,20 @@ A Power BI portfolio project for an executive view of revenue, margin, growth, a
 
 ## DAX
 
-Starter measures are in [powerbi/measures.dax](powerbi/measures.dax). They cover sales, gross profit, margin, target attainment, and year-over-year comparisons. Adjust date logic to the actual Date table in your model.
+Starter measures are in [powerbi/measures.md](powerbi/measures.md). They cover sales, gross profit, margin, target attainment, and year-over-year comparisons. Adjust date logic to the actual Date table in your model.
 
 ## Build it
 
 1. Import both CSV files into Power BI Desktop.
 2. Set data types, create the Date and Region dimensions, and configure relationships as described above.
-3. Add the measures from `powerbi/measures.dax`.
+3. Add the measures from `powerbi/measures.md`.
 4. Build the pages and add slicers for Year, Region, and ProductCategory.
 5. Validate totals against the source CSV and check behavior when slicers change.
 
 ## Repository layout
 
 - `data/` — fictional CSV sample data
-- `powerbi/measures.dax` — starter DAX measures
+- `powerbi/measures.md` — starter DAX measures in a copy-ready code block
 - `docs/model-and-design.md` — modeling choices, visual design, and validation checklist
 
 ## Limitations
