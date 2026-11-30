@@ -1,0 +1,13 @@
+OrderID,OrderDate,Region,ProductCategory,Product,Units,Revenue,Cost
+1001,2025-01-08,North,Electronics,Headphones,12,1440,840
+1002,2025-01-19,South,Home,Desk Lamp,18,900,450
+1003,2025-02-04,East,Electronics,Keyboard,15,1125,600
+1004,2025-02-17,West,Home,Chair,7,1750,1190
+1005,2025-03-03,North,Office,Notebook Set,30,750,330
+1006,2025-03-22,South,Electronics,Monitor,6,1800,1260
+1007,2025-04-11,East,Home,Storage Box,20,1000,540
+1008,2025-04-26,West,Office,Printer Paper,40,800,520
+1009,2025-05-06,North,Electronics,Webcam,10,1300,780
+1010,2025-05-21,South,Home,Chair,8,2000,1360
+1011,2025-06-09,East,Office,Notebook Set,25,625,275
+1012,2025-06-24,West,Electronics,Headphones,14,1680,980
