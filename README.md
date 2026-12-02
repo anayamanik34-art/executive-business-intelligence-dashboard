@@ -45,3 +45,15 @@ Starter measures are in [powerbi/measures.md](powerbi/measures.md). They cover s
 ## Limitations
 
 The sample is intentionally small and synthetic. It demonstrates a portfolio workflow, not real company performance. A Power BI `.pbix` is not included; recreate the report using the guide and starter assets.
+
+## Screenshots
+
+No rendered dashboard screenshot or Power BI workbook is included. The repository provides fictional data, starter DAX, a model guide, and page specifications that can be used to build the report.
+
+## Tech stack
+
+Power BI Desktop · DAX · CSV · dimensional data modeling.
+
+## Business value
+
+The proposed executive views connect revenue, margin, growth, and target attainment so decision-makers can review performance by date, region, and product category.
