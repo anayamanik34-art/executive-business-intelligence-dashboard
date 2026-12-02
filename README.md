@@ -57,3 +57,7 @@ Power BI Desktop · DAX · CSV · dimensional data modeling.
 ## Business value
 
 The proposed executive views connect revenue, margin, growth, and target attainment so decision-makers can review performance by date, region, and product category.
+
+## Requirements
+
+Power BI Desktop is required to build and view the report locally. Follow the build steps above with the supplied fictional CSV files; no separate installation is needed for the data assets.
